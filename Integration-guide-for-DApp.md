@@ -7,9 +7,9 @@
 
 # Check integration
 
-1. Deploy DApp with Nova Wallet integration on your testing environment and copy the url;
-2. Download latest Nova Wallet application from our [website](https://novawallet.io);
-3. Launch the app and create watch only wallet by using default NOVA option or by providing your wallet's Substrate and Ethereum addresses;
+0. Deploy DApp with Nova Wallet integration on your testing environment and copy the url;
+1. Download latest Nova Wallet application from our [website](https://novawallet.io);
+2. Launch the app and create watch only wallet by using default NOVA option or by providing your wallet's Substrate and Ethereum addresses;
 3. Open DApp by pasting DApp url into search field on DApps (Android)/Browser (iOS) tab;
 4. Initiate connection in the DApp interface using Nova Wallet option and make sure that wallet authorisation screen appears in the Nova Wallet;
 5. Accept connection in the Nova Wallet and make sure that DApp interface switches to the connected state (address from the Nova Wallet displays correctly);
