@@ -1,9 +1,9 @@
 # Integration steps
 
 0. Make sure that DApp interface is adopted for mobile platforms;
-1. Implement [Metamask protocol](https://docs.metamask.io/guide/rpc-api.html) on DApp side to communicate with Nova wallet mobile application [web bridge](https://github.com/nova-wallet/nova-wallet-metamask-js/blob/main/index.js). Follow best practice for [Metamask on mobile](https://docs.metamask.io/guide/mobile-best-practices.html#the-provider-window-ethereum).
-2. Make sure DApp properly switches chain using ```wallet_addEthereumChain``` and ```wallet_switchEthereumChain``` [protocol functions](https://docs.metamask.io/guide/rpc-api.html#table-of-contents) if Nova Wallet returns unsupported chain id.
-3. Use ```window.ethereum.isNovaWallet``` flag to determine that Nova Wallet connection option is supported and allow user to initiate it manually by choosing the option in the DApp interface. Feel free to use [brand kit](https://drive.google.com/drive/folders/10QbuBxVSASpUVYSGcW3e2gY4EzcR6p46) to display Nova Wallet icon for connection option in the DApp interface.
+1. Implement [Metamask protocol](https://docs.metamask.io/guide/rpc-api.html) on DApp side to communicate with Nova wallet mobile application [web bridge](https://github.com/nova-wallet/nova-wallet-metamask-js/blob/main/index.js). Follow best practice for [Metamask on mobile](https://docs.metamask.io/guide/mobile-best-practices.html#the-provider-window-ethereum);
+2. Make sure DApp properly switches chain using ```wallet_addEthereumChain``` and ```wallet_switchEthereumChain``` [protocol functions](https://docs.metamask.io/guide/rpc-api.html#table-of-contents) if Nova Wallet returns unsupported chain id;
+3. Use ```window.ethereum.isNovaWallet``` flag to determine that Nova Wallet connection option is supported and allow user to initiate it manually by choosing the option in the DApp interface. Feel free to use [brand kit](https://drive.google.com/drive/folders/10QbuBxVSASpUVYSGcW3e2gY4EzcR6p46) to display Nova Wallet icon for connection option in the DApp interface;
 
 # Check integration
 
