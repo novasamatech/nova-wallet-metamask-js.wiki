@@ -14,3 +14,4 @@
 4. Initiate connection in the DApp interface using Nova Wallet option and make sure that wallet authorisation screen appears in the Nova Wallet;
 5. Accept connection in the Nova Wallet and make sure that DApp interface switches to the connected state (address from the Nova Wallet displays correctly);
 6. Initiate transaction from DApp interface and make sure that transaction confirmation screen appears in the Nova Wallet;
+7. If you encountered any problems contact us either [in telegram](https://t.me/novawallet) or by [by email](mailto:support@novawallet.io) to obtain debuggable build
